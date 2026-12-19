@@ -1,0 +1,20 @@
+{
+  "name": "pub-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAN trivia game: TV display, phone controllers, host console",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "DATA_DIR=./.data node --watch server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

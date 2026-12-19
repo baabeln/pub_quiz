@@ -1,0 +1,19 @@
+{
+  "title": "General Knowledge (sample)",
+  "description": "A warm-up round mixing every question format.",
+  "defaults": { "time": 20 },
+  "questions": [
+    { "question": "What is the capital city of Australia?", "answers": ["Canberra"], "wrong": ["Sydney", "Melbourne", "Perth"], "category": "Geography" },
+    { "question": "Which planet is known as the Red Planet?", "answers": ["Mars"], "wrong": ["Venus", "Jupiter", "Mercury"], "category": "Science" },
+    { "question": "The Great Wall of China is a single continuous wall.", "tf": false, "category": "History" },
+    { "question": "Which of these are primary colours of light?", "answers": ["Red", "Green", "Blue"], "wrong": ["Yellow"], "category": "Science" },
+    { "question": "How many sides does a hexagon have?", "answers": ["6"], "wrong": ["5", "7", "8"], "category": "Maths", "time": 10 },
+    { "question": "Who painted the Mona Lisa?", "answers": ["Leonardo da Vinci"], "wrong": ["Michelangelo", "Raphael", "Donatello"], "category": "Art" },
+    { "question": "Water boils at 100 °C at sea level.", "tf": true, "category": "Science", "time": 10 },
+    { "question": "Which of these are mammals?", "answers": ["Dolphin", "Bat"], "wrong": ["Shark", "Penguin"], "category": "Nature" },
+    { "question": "What is the largest ocean on Earth?", "answers": ["Pacific"], "wrong": ["Atlantic", "Indian", "Arctic"], "category": "Geography" },
+    { "question": "In which year did humans first land on the Moon?", "answers": ["1969"], "wrong": ["1965", "1972", "1959"], "category": "History" },
+    { "question": "What is the chemical symbol for gold?", "answers": ["Au"], "wrong": ["Ag", "Gd", "Go"], "category": "Science" },
+    { "question": "Which instrument has 88 keys on a standard modern version?", "answers": ["Piano"], "wrong": ["Organ", "Accordion", "Harpsichord"], "category": "Music" }
+  ]
+}

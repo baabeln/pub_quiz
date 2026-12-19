@@ -1,0 +1,4 @@
+type,question,correct,wrong1,wrong2,wrong3,time,points,speed,category,image
+multiple_choice,What is the capital of France?,Paris,Lyon,Marseille,Nice,20,100,off,Geography,
+true_false,The Pacific is the largest ocean.,true,,,,15,,,Geography,
+multi_select,Which of these are prime numbers?,2|3,4,9,,30,200,on,Maths,

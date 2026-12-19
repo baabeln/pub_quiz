@@ -1,0 +1,30 @@
+Title: Movie Night (sample)
+# Plain-text format: Q: starts a question, * marks a correct answer, - a wrong one.
+# Optional lines: time:, points:, speed: on|off, category:, image:, type:
+
+Q: Which film features the line "May the Force be with you"?
+* Star Wars
+- Star Trek
+- Dune
+- Avatar
+category: Movies
+
+Q: Toy Story was the first entirely computer-animated feature film.
+TF: true
+category: Movies
+
+Q: Which of these films were directed by Christopher Nolan?
+* Inception
+* Interstellar
+- Avatar
+- Titanic
+category: Movies
+time: 30
+
+Q: What is the name of the wizarding school in Harry Potter?
+* Hogwarts
+- Durmstrang
+- Beauxbatons
+- Ilvermorny
+category: Movies
+speed: on

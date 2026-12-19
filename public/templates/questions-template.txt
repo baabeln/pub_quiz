@@ -1,0 +1,21 @@
+Title: My quiz
+# Blank lines separate questions. * = correct, - = wrong.
+
+Q: What is the capital of France?
+* Paris
+- Lyon
+- Marseille
+- Nice
+time: 20
+category: Geography
+
+Q: The Pacific is the largest ocean.
+TF: true
+
+Q: Which of these are prime numbers?
+* 2
+* 3
+- 4
+- 9
+speed: on
+points: 200

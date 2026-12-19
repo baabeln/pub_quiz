@@ -1,0 +1,10 @@
+{
+  "title": "My quiz",
+  "defaults": { "time": 20, "points": 100, "speed": false },
+  "questions": [
+    { "question": "What is the capital of France?", "answers": ["Paris"], "wrong": ["Lyon", "Marseille", "Nice"], "category": "Geography" },
+    { "question": "The Pacific is the largest ocean.", "tf": true },
+    { "question": "Which of these are prime numbers?", "answers": ["2", "3"], "wrong": ["4", "9"], "speed": true, "points": 200 },
+    { "question": "Order is kept when you list options yourself", "options": [{ "text": "First" }, { "text": "Second", "correct": true }] }
+  ]
+}

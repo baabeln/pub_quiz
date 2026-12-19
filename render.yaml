@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: pub-quiz
+    runtime: node
+    plan: 0.5c-512mb
+    numInstances: 1
+    buildCommand: npm ci --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeployTrigger: 'off'
+    disk:
+      name: quiz-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: '22.x'
+      - key: DATA_DIR
+        value: /var/data
+      - key: SECURE_COOKIES
+        value: 'true'
+      - key: HOST_PASSWORD
+        sync: false

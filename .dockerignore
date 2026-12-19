@@ -1,0 +1,70 @@
+# Companion ignore file for services/_template/Dockerfile.
+#
+# Named `dockerignore` rather than `.dockerignore` on purpose: a dotfile here would
+# apply to *this* repository's own builds, not the app's. Rename it when you copy it:
+#
+#     cp services/_template/dockerignore <app-repo>/.dockerignore
+#
+# What this is for is not tidiness. Everything in the build context is readable by
+# every layer of the build and ends up in the image if a `COPY . .` picks it up, so an
+# ignore file is the difference between shipping an image and shipping your .git
+# history and your local .env with it.
+
+# Version control — large, and carries every secret ever committed and reverted.
+.git
+.gitignore
+.gitattributes
+
+# Local environment files. The homelab supplies configuration through env_file from a
+# SOPS-encrypted secret at deploy time; a local .env must never be baked into an image.
+.env
+.env.*
+*.env
+
+# Keys and certificates. Present here as a backstop: they should never be in the repo
+# at all, and if one is, this at least keeps it out of the published image.
+*.pem
+*.key
+*.p12
+id_rsa*
+.age-key.txt
+
+# Dependencies — reinstalled inside the build, and a host-built node_modules may
+# contain native binaries compiled for the wrong architecture.
+node_modules
+vendor
+.venv
+venv
+__pycache__
+*.pyc
+
+# Build output, restored by the build itself.
+dist
+build
+target
+*.egg-info
+
+# Test, CI and editor files: not needed at runtime, and they invalidate the build
+# cache on every unrelated change.
+.forgejo
+.github
+.vscode
+.idea
+coverage
+.pytest_cache
+.ruff_cache
+*.test.js
+*.spec.js
+tests
+test
+__tests__
+
+# Documentation and local scratch.
+*.md
+!README.md
+docs
+.copilot-tracking
+
+# OS noise.
+.DS_Store
+Thumbs.db

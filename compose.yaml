@@ -1,0 +1,19 @@
+# Local run: `docker compose up --build`, then open http://localhost:8080/host
+services:
+  trivia:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      QUIZ_TITLE: Pub Quiz
+      # PUBLIC_URL: http://192.168.1.10:8080   # what the join QR code points at
+      # HOST_PASSWORD: change-me              # otherwise chosen on first visit to /host
+    volumes:
+      - ./.data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
